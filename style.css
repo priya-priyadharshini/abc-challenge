@@ -1,0 +1,20 @@
+/* Background grey */
+body {
+    background-color: grey;
+    font-family: Arial;
+}
+
+/* Default h3 green */
+h3 {
+    color: green;
+}
+
+/* Blue class */
+.blue {
+    color: blue;
+}
+
+/* One red h3 */
+.red {
+    color: red;
+}
